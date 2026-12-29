@@ -1,0 +1,10 @@
+SINTA & ILHAM
+Undangan parodi untuk teman sekelas
+
+Ekstrak ZIP, lalu buka index.html di folder utama menggunakan Chrome, Safari, atau peramban lain yang mendukung JavaScript. Musik, ilustrasi, dan huruf sudah menyatu di dalamnya. Gunakan peramban penuh jika pratinjau dokumen di HP tidak merespons.
+
+Pilih Buka Undangan, kemudian Waktu & Tempat. Coba Amplop Digital dan Lihat Lokasi. Semua nominal hanyalah lelucon. Tidak ada uang yang dikirim.
+
+Untuk mengedit, buka folder sumber. Ubah index.html untuk isi acara, app.js untuk lelucon dan hitung mundur, atau style.css untuk tampilan. Buka index.html di dalam folder sumber untuk melihat hasil edit. Salinan mandiri di folder utama tidak berubah otomatis.
+
+Siapa pun yang mempunyai salinan ZIP bisa membukanya secara offline meskipun situs web masih privat.
